@@ -1,0 +1,6 @@
+2026-12-08T10:00:01Z linux-01 sshd[712]: Failed password for analyst from 192.0.2.45 port 50200 ssh2
+2026-12-08T10:00:03Z linux-01 sshd[713]: Failed password for analyst from 192.0.2.45 port 50201 ssh2
+2026-12-08T10:00:05Z linux-01 sshd[714]: Failed password for analyst from 192.0.2.45 port 50202 ssh2
+2026-12-08T10:00:07Z linux-01 sshd[715]: Failed password for analyst from 192.0.2.45 port 50203 ssh2
+2026-12-08T10:00:09Z linux-01 sshd[716]: Failed password for analyst from 192.0.2.45 port 50204 ssh2
+2026-12-08T10:00:15Z linux-01 sudo[720]: analyst : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/id

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Packet Ledger · SOC lab</title>
+<link rel="stylesheet" href="style.css"><script defer src="replay.js"></script><script defer src="readers.js"></script><script defer src="app.js"></script></head>
+<body><header><b>▤ &nbsp; Packet Ledger</b><span>Enterprise SOC / Evidence desk</span></header>
+<main><section class="intake"><div><h1>Evidence desk<span>.</span></h1><p>Open a network capture or log to inspect its records.</p></div>
+<button id="drop"><b>＋ &nbsp; Open evidence file</b><small>Drop here or browse · PCAP, LOG, TXT, NDJSON</small></button>
+<input id="file" type="file" hidden accept=".pcap,.cap,.pcapng,.log,.txt,.ndjson,.json,.jsonl"></section>
+<p id="status" role="status"></p>
+<section class="sheet"><div class="heading"><div><small>OPEN FILE</small><h2 id="dataset">SOC lab replay</h2></div><button id="sample">Load sample</button></div>
+<div id="summary"></div><div class="tools"><input id="search" type="search" aria-label="Search evidence" placeholder="Search records, addresses or messages"><select id="scope" aria-label="Record filter"><option>All records</option><option>Findings</option><option>IOC sightings</option></select></div>
+<div class="scroll"><table><thead><tr><th>Record</th><th>Time · UTC</th><th>Source</th><th>Observation</th><th>Address</th></tr></thead><tbody id="events"></tbody></table></div>
+<footer><span id="count" aria-live="polite"></span><div><button id="prev">Previous</button> <button id="next">Next</button></div></footer></section></main>
+<dialog id="detail"><form method="dialog"><button>Close</button></form><h2>Record detail</h2><pre></pre></dialog></body></html>
