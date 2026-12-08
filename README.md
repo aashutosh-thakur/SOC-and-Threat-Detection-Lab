@@ -2,6 +2,20 @@
 
 Investigate eight synthetic observations from one Linux endpoint. The timeline starts with a firewall pass and an SSH connection burst, then records five authentication failures and a sudo command run as root. A sample MISP attribute identifies the source address. All examples run from this directory.
 
+## Screenshots
+
+**Lab replay.** Eight synthetic records appear in time order, from the firewall pass through the privileged execution.
+
+![Packet Ledger showing eight replay records, three findings and seven IOC sightings](screenshots/lab-replay.png)
+
+**Authentication log.** Searching the imported sample log for `192.0.2.45` isolates five failed SSH logins.
+
+![Five matching SSH authentication failures from auth.log](screenshots/ssh-log.png)
+
+**Packet inspection.** Opening frame 1 of the sample PCAP shows a TCP connection attempt to port 22 on `192.0.2.10`.
+
+![Frame detail with source and destination addresses and TCP ports](screenshots/packet-detail.png)
+
 ## Run the offline case
 
 Open [Packet Ledger](dashboard/dist/index.html) in your browser. Drop a classic PCAP, UTF-8 text log, or newline-delimited JSON file onto **Open evidence file**. Click a record number for its details. Capture records include frame length and capture time. Ethernet IPv4 TCP/UDP records also include addresses and ports when available. Other link types retain frame metadata. Convert PCAPNG to classic PCAP before import. The viewer accepts up to 16 MiB and 50,000 records per file. Log lines without a parseable timestamp retain their original text. Findings and IOC filters use fields present in imported events. For correlated Wazuh records, import the output of soc.py. Files stay in the browser tab.
