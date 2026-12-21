@@ -1,4 +1,4 @@
-# Enterprise SOC and Threat Detection Lab
+# SOC and Threat Detection Lab
 
 Investigate eight synthetic observations from one Linux endpoint. The timeline starts with a firewall pass and an SSH connection burst, then records five authentication failures and a sudo command run as root. A sample MISP attribute identifies the source address. All examples run from this directory.
 
